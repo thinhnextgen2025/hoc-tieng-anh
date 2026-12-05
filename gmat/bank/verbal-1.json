@@ -1,0 +1,826 @@
+{
+"passages": [
+{
+"id": "rc1",
+"title": "Passage 1 · Digital platforms",
+"html": "<p>For much of the past two decades, conventional wisdom held that digital platforms—ride-hailing apps, food-delivery services, online marketplaces—tend toward \"winner-take-all\" outcomes. Because each additional user makes a platform more valuable to every other user, the argument went, the largest platform in a market would steadily draw users away from its rivals until it alone remained. Investors acted on this logic, pouring capital into firms that promised to grow fastest, even at the cost of heavy losses.</p>\n<p>Recent research suggests that this view overlooks a crucial factor: multi-homing, the practice of using several competing platforms at once. When switching between apps costs users almost nothing, drivers can register with three ride-hailing services, and passengers can compare prices across all of them before each trip. In such markets, network effects still matter, but they do not lock users in. A smaller platform that offers a lower price or a shorter wait can capture a trip without persuading anyone to abandon its larger rival.</p>\n<p>The implication is not that scale is irrelevant. Larger platforms can still spread fixed costs, such as software development, over more transactions. But where multi-homing is common, scale yields a cost advantage rather than an unassailable position, and profits are correspondingly thinner than early investors expected. Markets in which users find multi-homing costly—for example, professional networking sites, where a user's accumulated contacts and endorsements cannot easily be transferred—are more likely to fit the winner-take-all model.</p>"
+},
+{
+"id": "rc2",
+"title": "Passage 2 · Mangroves and carbon",
+"html": "<p>Coastal mangrove forests occupy less than one percent of the world's tropical forest area, yet they have attracted growing attention from climate scientists. The reason lies below ground. Because mangrove soils are waterlogged and low in oxygen, the microbes that would ordinarily decompose fallen leaves and dead roots work very slowly. Organic material therefore accumulates over centuries, and a hectare of mangrove can store several times as much carbon as a hectare of upland rainforest, most of it in the soil rather than in the trees themselves.</p>\n<p>This storage capacity cuts both ways. When mangroves are cleared for shrimp ponds or coastal development, the exposed soil dries, oxygen penetrates it, and decomposition accelerates. Carbon that took centuries to accumulate can be released within a few decades. For this reason, some researchers argue that protecting existing mangroves yields far greater climate benefits per hectare than planting new ones, since a newly planted stand needs many years to rebuild the soil carbon lost in clearing.</p>\n<p>Restoration projects have nevertheless proliferated, partly because planting seedlings produces visible, easily counted results that appeal to funders. Yet survival rates for planted mangroves are often low. Many projects place seedlings on mudflats that are flooded too deeply or too long for mangroves to survive—sites that lacked mangroves for exactly that reason. Projects that instead restore tidal flow to former mangrove sites, allowing seeds from nearby forests to establish themselves naturally, have frequently achieved better results at lower cost.</p>"
+},
+{
+"id": "rc3",
+"title": "Passage 3 · Default options",
+"html": "<p>When employers began enrolling new workers in retirement savings plans automatically—allowing them to opt out rather than requiring them to opt in—participation rates rose dramatically, in some firms from under 50 percent to over 90 percent. The result was widely celebrated as evidence that small changes in how choices are presented, or \"nudges,\" can produce large changes in behavior without restricting anyone's freedom.</p>\n<p>Later studies, however, complicated this success story. Many automatically enrolled workers remained at the default contribution rate, which employers often set low—typically 3 percent of salary—to avoid discouraging participation. Some of these workers, who under the old opt-in system would have actively chosen to save more, ended up saving less than they otherwise would have. In addition, a share of automatically enrolled workers withdrew their balances when they changed jobs, often paying penalties, which suggests that a default can produce participation without producing genuine commitment.</p>\n<p>None of this means that automatic enrollment has failed. Its net effect on total savings is still positive in most studies. But the experience illustrates that a default shapes not only whether people act but also how much, and that designers of nudges must attend to every parameter they set. Some firms now pair automatic enrollment with \"automatic escalation,\" which raises the contribution rate by one percentage point each year unless the worker objects.</p>"
+},
+{
+"id": "rc4",
+"title": "Passage 4 · The shipping container",
+"html": "<p>Histories of globalization often credit the standardized shipping container, introduced in the 1950s, with slashing the cost of moving goods across oceans. The container's advantage seems obvious: instead of loading thousands of loose sacks and crates by hand, dockworkers could lift a sealed steel box directly from truck to ship with a crane. Yet for more than a decade after its introduction, the container changed surprisingly little. Shipping costs fell only modestly, and many ports declined to invest in the cranes and storage yards that the new system required.</p>\n<p>The delay was not primarily technological. Containers delivered their largest savings only when an entire chain—ports, ships, trucks, rail lines, and the customs procedures linking them—was reorganized around them. A shipper gained little from packing goods in a container if the receiving port could not unload it efficiently, and ports had little reason to build expensive cranes until enough shippers used containers. Each party waited for the others. Agreements on standard container dimensions, reached only after years of negotiation, helped break this deadlock, as did large government shipping contracts that guaranteed early adopters a volume of business.</p>\n<p>Economic historians have drawn a broader lesson from this episode. The productivity gains from a new technology may lag its invention by many years, not because the technology is immature, but because the surrounding system must be redesigned to exploit it.</p>"
+}
+],
+"questions": [
+{
+"id": "v001",
+"t": "cr_str",
+"d": 3,
+"f": "mc",
+"q": "<p>Riverton's city council replaced the traffic lights at 20 high-accident intersections with roundabouts. In the following year, collisions at those intersections fell by 40 percent. The council concludes that the roundabouts caused the decline.</p><p><b>Which of the following, if true, most strengthens the argument?</b></p>",
+"ch": [
+"Several neighboring cities have also installed roundabouts.",
+"Some Riverton drivers initially found the roundabouts confusing.",
+"Collisions at Riverton intersections that kept their traffic lights remained roughly unchanged over the same period.",
+"The 20 intersections were chosen because they had the highest accident rates in the city.",
+"Roundabouts are less expensive to maintain than traffic lights."
+],
+"a": 2,
+"e": "Kết luận nhân quả: roundabout → giảm tai nạn. Củng cố mạnh nhất là loại bỏ nguyên nhân khác: các ngã tư giữ đèn (nhóm đối chứng) không giảm → sự giảm không phải do xu hướng chung. Ý \"chọn vì tai nạn cao nhất\" lại gợi hồi quy về trung bình (làm yếu). Chi phí, sự bối rối, thành phố khác đều không liên quan tới nhân quả."
+},
+{
+"id": "v002",
+"t": "cr_str",
+"d": 4,
+"f": "mc",
+"q": "<p>At a software company, teams that hold a daily 15-minute stand-up meeting ship new features 20 percent faster than teams that do not. The chief technology officer therefore plans to require daily stand-ups for all teams in order to increase the speed at which features are shipped.</p><p><b>Which of the following, if true, most strongly supports the prediction that the plan will achieve its goal?</b></p>",
+"ch": [
+"When several teams that had not held stand-ups adopted them on a trial basis, their shipping speed rose to match that of the other teams.",
+"Some employees regard stand-ups as an unnecessary interruption.",
+"Daily stand-ups are widely used in the software industry.",
+"The teams that already hold stand-ups tend to be the company's most experienced teams.",
+"Features that are shipped faster are not necessarily of lower quality."
+],
+"a": 0,
+"e": "Dữ liệu ban đầu chỉ là tương quan. Bằng chứng \"thử nghiệm\": nhóm chưa có stand-up áp dụng thì tốc độ tăng lên → ủng hộ quan hệ nhân quả và kế hoạch. \"Nhóm có stand-up là nhóm giàu kinh nghiệm\" là nguyên nhân khác (làm yếu). Chất lượng không phải mục tiêu của kế hoạch."
+},
+{
+"id": "v003",
+"t": "cr_str",
+"d": 4,
+"f": "mc",
+"q": "<p>Pottery fragments found at Site K are made from a type of clay that occurs naturally only in a region 200 kilometers away. Archaeologists conclude that the people of Site K traded with communities living near that clay source.</p><p><b>Which of the following, if true, most strengthens the argument?</b></p>",
+"ch": [
+"The clay is heavy and difficult to transport over long distances.",
+"Communities near the clay source rarely traveled far from home.",
+"Pottery was a common trade good in many ancient societies.",
+"The fragments' decorative style matches that of pottery made near the clay source, and no kilns or other pottery-making equipment have been found at Site K.",
+"The people of Site K also made some pottery from local clay."
+],
+"a": 3,
+"e": "Cách giải thích khác: người Site K tự đi lấy đất sét về làm gốm. Đáp án đúng cho thấy gốm được làm sẵn ở vùng nguồn (cùng phong cách, Site K không có lò) → nhiều khả năng đến qua trao đổi. \"Gốm là hàng trao đổi phổ biến\" quá chung chung, không nói về Site K."
+},
+{
+"id": "v004",
+"t": "cr_str",
+"d": 3,
+"f": "mc",
+"q": "<p>Nutritionist: People who eat breakfast every day are less likely to be obese than people who regularly skip breakfast. Therefore, eating breakfast helps prevent obesity.</p><p><b>Which of the following, if true, most strengthens the argument?</b></p>",
+"ch": [
+"Breakfast foods vary widely in calorie content.",
+"In a study in which participants were randomly assigned either to eat or to skip breakfast for a year, those assigned to eat breakfast gained less weight.",
+"People who skip breakfast often do so because they are dieting after having gained weight.",
+"Many obese people eat breakfast every day.",
+"People who eat breakfast also tend to exercise more than people who skip it."
+],
+"a": 1,
+"e": "Tương quan → nhân quả. Thí nghiệm phân nhóm ngẫu nhiên loại bỏ nguyên nhân ngược và biến thứ ba → củng cố mạnh nhất. Hai ý \"ăn kiêng vì đã tăng cân\" (nhân quả ngược) và \"tập thể dục nhiều hơn\" (nguyên nhân khác) đều làm yếu."
+},
+{
+"id": "v005",
+"t": "cr_str",
+"d": 4,
+"f": "mc",
+"q": "<p>Since Retailer X began offering free returns on online orders, its online revenue has grown 30 percent, and the added cost of processing returns has been much smaller than the profit from the additional sales. X's chief financial officer concludes that offering free returns caused the increase in X's net profit.</p><p><b>Which of the following, if true, most strengthens the argument?</b></p>",
+"ch": [
+"Some customers abuse free-return policies by returning used items.",
+"X raised prices on many items at the same time that it introduced free returns.",
+"X's in-store sales also grew by about 30 percent during the same period.",
+"The cost of processing a return has fallen across the retail industry.",
+"During the same period, online sales of X's main competitors, none of which offered free returns, remained flat."
+],
+"a": 4,
+"e": "Cần chứng minh tăng trưởng do chính sách đổi trả. Đối thủ không có đổi trả miễn phí thì đứng yên → loại khả năng cả thị trường tăng. Tăng giá cùng lúc và doanh số cửa hàng cũng tăng 30% đều gợi nguyên nhân khác (làm yếu)."
+},
+{
+"id": "v011",
+"t": "cr_wkn",
+"d": 3,
+"f": "mc",
+"q": "<p>In City B, neighborhoods with more public libraries have higher average household incomes. The mayor therefore proposes building new libraries in low-income neighborhoods in order to raise residents' incomes.</p><p><b>Which of the following, if true, most seriously weakens the argument?</b></p>",
+"ch": [
+"Library use has increased throughout City B.",
+"Libraries have tended to be built in neighborhoods that were already wealthy, because those neighborhoods generate more tax revenue.",
+"Building new libraries would be expensive.",
+"Some low-income residents already use libraries in other neighborhoods.",
+"Many libraries offer free job-training programs."
+],
+"a": 1,
+"e": "Lập luận coi thư viện là nguyên nhân của thu nhập. Đáp án đúng chỉ ra nhân quả ngược: giàu trước rồi mới có thư viện. \"Tốn kém\" chỉ nói về chi phí, không phá được việc kế hoạch có làm tăng thu nhập hay không; \"đào tạo nghề\" lại củng cố."
+},
+{
+"id": "v012",
+"t": "cr_wkn",
+"d": 4,
+"f": "mc",
+"q": "<p>Company Q replaced its telephone customer-service center with online chat support. The average time agents spend handling each inquiry fell by 35 percent. Management concludes that chat support is more efficient and will reduce the company's customer-service staffing costs.</p><p><b>Which of the following, if true, most seriously weakens the argument?</b></p>",
+"ch": [
+"Customers over age 60 generally prefer telephone support.",
+"Telephone agents had a higher turnover rate than chat agents.",
+"Chat agents can handle three conversations at once.",
+"After the switch, the number of inquiries rose sharply, because customers often needed several chat sessions to resolve a single problem.",
+"Chat software licenses are inexpensive."
+],
+"a": 3,
+"e": "Chi phí nhân sự = thời gian/lượt × số lượt. Thời gian mỗi lượt giảm nhưng số lượt tăng mạnh (khách phải chat nhiều lần) → tổng tải có thể không giảm. \"Xử lý 3 cuộc cùng lúc\" là củng cố."
+},
+{
+"id": "v013",
+"t": "cr_wkn",
+"d": 4,
+"f": "mc",
+"q": "<p>Agricultural economist: Farmers in Province T who planted the drought-resistant rice variety DR-5 last season harvested 18 percent more rice per hectare than farmers who did not. Therefore, planting DR-5 increases rice yields.</p><p><b>Which of the following, if true, most seriously weakens the argument?</b></p>",
+"ch": [
+"The farmers who adopted DR-5 were mainly those with irrigated land and access to subsidized fertilizer.",
+"DR-5 seed costs more than conventional seed.",
+"Rice yields in Province T have risen steadily for a decade.",
+"DR-5 was developed by a respected research institute.",
+"Last season's rainfall in Province T was close to the long-term average."
+],
+"a": 0,
+"e": "Nhóm áp dụng DR-5 khác nhóm còn lại ở điều kiện canh tác (có tưới, có phân trợ giá) → năng suất cao có thể do các yếu tố đó (nguyên nhân khác, sai lệch chọn mẫu). Xu hướng tăng 10 năm ảnh hưởng cả hai nhóm, không giải thích chênh lệch."
+},
+{
+"id": "v014",
+"t": "cr_wkn",
+"d": 5,
+"f": "mc",
+"q": "<p>Since a café chain introduced a loyalty app, the share of its revenue that comes from repeat customers has risen from 40 percent to 55 percent. The marketing team concludes that the app has made the chain's customers more loyal.</p><p><b>Which of the following, if true, most seriously weakens the argument?</b></p>",
+"ch": [
+"Many competing chains also offer loyalty apps.",
+"The app gives customers a free drink after every ten purchases.",
+"Downloads of the app exceeded the marketing team's expectations.",
+"Repeat customers spend more per visit than one-time customers.",
+"During the same period, the chain closed several outlets near tourist attractions, which had served mainly one-time visitors."
+],
+"a": 4,
+"e": "Bẫy tỉ lệ: tỉ trọng khách quen tăng có thể do mẫu số (khách vãng lai) giảm chứ không phải khách quen tăng. Đóng cửa hàng ở khu du lịch làm mất khách vãng lai → tỉ trọng tự tăng mà lòng trung thành không đổi."
+},
+{
+"id": "v015",
+"t": "cr_wkn",
+"d": 3,
+"f": "mc",
+"q": "<p>To reduce traffic congestion downtown, the city plans to double the fees at downtown parking lots, expecting that many commuters who now drive will switch to public transit.</p><p><b>Which of the following, if true, most strongly suggests that the plan will fail to achieve its goal?</b></p>",
+"ch": [
+"Congestion downtown is worst between 7 and 9 a.m.",
+"Public transit is already cheaper than driving for most commuters.",
+"Most downtown commuters who drive have their parking fees fully reimbursed by their employers.",
+"Revenue from the higher fees will be used to buy new buses.",
+"Some downtown residents oppose the higher fees."
+],
+"a": 2,
+"e": "Kế hoạch dựa vào việc phí cao làm người lái xe đổi hành vi. Nếu công ty hoàn trả phí, người lái xe không chịu chi phí tăng → không có động lực chuyển. Mua thêm xe buýt lại hỗ trợ kế hoạch."
+},
+{
+"id": "v016",
+"t": "cr_wkn",
+"d": 4,
+"f": "mc",
+"q": "<p>Hospitals that adopted electronic health records (EHR) reported 25 percent fewer medication errors within two years of adoption. Health officials conclude that adopting EHR reduces medication errors.</p><p><b>Which of the following, if true, most seriously weakens the argument?</b></p>",
+"ch": [
+"EHR systems automatically flag dangerous drug interactions.",
+"Some nurses found EHR systems difficult to learn.",
+"When they adopted EHR, the hospitals also began classifying certain errors as \"near misses,\" which are not counted as medication errors in their reports.",
+"Adopting EHR was costly for most hospitals.",
+"Hospitals that did not adopt EHR also reported slightly fewer medication errors."
+],
+"a": 2,
+"e": "Số liệu giảm có thể do đổi cách đếm chứ không phải lỗi thật giảm → làm yếu mạnh nhất. Bệnh viện không dùng EHR chỉ giảm \"nhẹ\" thì chênh lệch 25% vẫn ủng hộ kết luận. \"Tự động cảnh báo\" là củng cố."
+},
+{
+"id": "v021",
+"t": "cr_asm",
+"d": 3,
+"f": "mc",
+"q": "<p>Mai's bakery will earn more profit next month if it extends its opening hours until 9 p.m., because many office workers walk past the bakery between 6 p.m. and 9 p.m.</p><p><b>The argument depends on which of the following assumptions?</b></p>",
+"ch": [
+"Enough of the office workers who walk past in the evening will make purchases to more than cover the added cost of staying open longer.",
+"Mai's bakery sells the best bread in its neighborhood.",
+"Office workers do not walk past the bakery before 6 p.m.",
+"Mai will need to hire additional staff to stay open later.",
+"All competing bakeries close before 6 p.m."
+],
+"a": 0,
+"e": "Từ \"có nhiều người đi qua\" đến \"lợi nhuận tăng\" cần giả định họ mua đủ để bù chi phí mở thêm giờ. Phép phủ định: nếu doanh thu thêm không bù được chi phí → kết luận sụp đổ."
+},
+{
+"id": "v022",
+"t": "cr_asm",
+"d": 4,
+"f": "mc",
+"q": "<p>The new metro line will reduce the average commute time of District 9 residents, because metro trains travel faster than the buses that currently serve the same route.</p><p><b>The argument depends on which of the following assumptions?</b></p>",
+"ch": [
+"Bus fares will increase after the metro opens.",
+"Metro trains will be air-conditioned.",
+"Most District 9 residents work in District 1.",
+"The time saved by the trains' greater speed will not be offset by additional time spent reaching metro stations and waiting for trains.",
+"Metro trains will be more comfortable than buses."
+],
+"a": 3,
+"e": "Tàu nhanh hơn chưa chắc tổng thời gian đi làm giảm: phải tính cả thời gian đi bộ tới ga và chờ tàu. Phủ định đáp án đúng (\"thời gian tăng thêm bù hết phần tiết kiệm\") → kết luận sai."
+},
+{
+"id": "v023",
+"t": "cr_asm",
+"d": 4,
+"f": "mc",
+"q": "<p>A new pesticide kills the beetles that destroy many coffee crops. Therefore, coffee farmers who use the pesticide will harvest more coffee.</p><p><b>The argument depends on which of the following assumptions?</b></p>",
+"ch": [
+"Beetles are the only pests that damage coffee crops.",
+"The pesticide will not harm the coffee plants, or the insects that pollinate them, enough to offset the benefit of killing the beetles.",
+"The beetles will never become resistant to the pesticide.",
+"All coffee farmers in the region will use the pesticide.",
+"The pesticide costs less than other pesticides."
+],
+"a": 1,
+"e": "Giả định cần thiết phải \"vừa đủ\": thuốc không gây hại lớn hơn lợi ích. \"Bọ là loài hại duy nhất\" và \"không bao giờ kháng thuốc\" quá mạnh – kết luận vẫn đứng được nếu chúng sai."
+},
+{
+"id": "v024",
+"t": "cr_asm",
+"d": 4,
+"f": "mc",
+"q": "<p>Hiring manager: Candidates who score in the top 10 percent on our coding test perform better on the job than other candidates. Therefore, to improve our team's overall performance, we should hire only candidates who score in the top 10 percent.</p><p><b>The argument depends on which of the following assumptions?</b></p>",
+"ch": [
+"Candidates who score below the top 10 percent never perform well.",
+"The coding test is the only valid measure of job performance.",
+"Candidates in the top 10 percent will expect higher salaries.",
+"Competing companies use the same coding test.",
+"Improvements in individual employees' job performance can lead to improvements in the team's overall performance."
+],
+"a": 4,
+"e": "Lập luận nhảy từ \"cá nhân giỏi hơn\" sang \"đội làm tốt hơn\". Nếu hiệu quả cá nhân không ảnh hưởng gì tới hiệu quả đội thì kết luận sụp đổ → đây là giả định cần thiết. \"Duy nhất\", \"không bao giờ\" là quá mạnh."
+},
+{
+"id": "v025",
+"t": "cr_asm",
+"d": 4,
+"f": "mc",
+"q": "<p>Economist: Country Z's exports rose 12 percent in the year after its currency weakened. Clearly, the weaker currency made Z's goods cheaper for foreign buyers and thereby increased foreign demand for them.</p><p><b>The argument depends on which of the following assumptions?</b></p>",
+"ch": [
+"Z's currency will weaken further next year.",
+"Z's exporters did not raise their prices, measured in Z's currency, by enough to fully offset the currency's decline.",
+"Other countries' exports grew by less than 12 percent.",
+"Price is the only factor foreign buyers consider.",
+"Z's imports declined over the same period."
+],
+"a": 1,
+"e": "Đồng tiền yếu chỉ làm hàng rẻ hơn với người mua nước ngoài nếu nhà xuất khẩu không tăng giá nội tệ tương ứng. Phủ định → hàng không rẻ hơn → cơ chế của lập luận không còn. \"Giá là yếu tố duy nhất\" quá mạnh."
+},
+{
+"id": "v026",
+"t": "cr_asm",
+"d": 3,
+"f": "mc",
+"q": "<p>Only 2 percent of the town's households lack internet access. Therefore, moving all of the town's public notices online will allow the notices to reach nearly every resident.</p><p><b>The argument depends on which of the following assumptions?</b></p>",
+"ch": [
+"Most residents prefer reading notices online.",
+"Several other towns have moved their notices online.",
+"Printing paper notices is expensive.",
+"Residents of households with internet access will actually look at the town's online notices.",
+"The 2 percent of households without access will get it soon."
+],
+"a": 3,
+"e": "Có internet ≠ đọc thông báo. Lập luận cần giả định người có internet sẽ thực sự xem. \"Thích đọc online hơn\" không cần thiết – không thích vẫn có thể đọc."
+},
+{
+"id": "v031",
+"t": "cr_inf",
+"d": 3,
+"f": "mc",
+"q": "<p>In Region M, every farm that grows dragon fruit also grows mangoes. Some farms that grow mangoes use drip irrigation. No farm that uses drip irrigation grows rice.</p><p><b>If the statements above are true, which of the following must also be true?</b></p>",
+"ch": [
+"Some farms that grow mangoes do not grow rice.",
+"Every farm that grows mangoes also grows dragon fruit.",
+"No farm that grows rice also grows mangoes.",
+"No farm that grows dragon fruit grows rice.",
+"Some farms that grow dragon fruit use drip irrigation."
+],
+"a": 0,
+"e": "Có trang trại trồng xoài dùng tưới nhỏ giọt, mà trang trại tưới nhỏ giọt không trồng lúa → những trang trại xoài đó không trồng lúa. Các đáp án khác có thể đúng nhưng không bắt buộc."
+},
+{
+"id": "v032",
+"t": "cr_inf",
+"d": 4,
+"f": "mc",
+"q": "<p>In 2025, Company H's revenue increased by 10 percent over 2024, while its total costs increased by 15 percent. H earned a profit—revenue minus costs—in both years.</p><p><b>If the statements above are true, which of the following must also be true?</b></p>",
+"ch": [
+"H's profit in dollars was lower in 2025 than in 2024.",
+"H's costs exceeded its revenue in 2025.",
+"H's 2025 profit was less than 10 percent of its 2025 revenue.",
+"H's costs increased by more dollars than its revenue did.",
+"H's profit as a percentage of its revenue was lower in 2025 than in 2024."
+],
+"a": 4,
+"e": "Biên lợi nhuận = 1 − chi phí/doanh thu. Tỉ số chi phí/doanh thu tăng (×1,15/1,1) → biên giảm, chắc chắn. Lợi nhuận tuyệt đối có thể tăng hoặc giảm tùy quy mô chi phí (ví dụ chi phí rất nhỏ so với doanh thu thì lợi nhuận vẫn tăng)."
+},
+{
+"id": "v033",
+"t": "cr_inf",
+"d": 3,
+"f": "mc",
+"q": "<p>In a survey of City P residents, 60 percent said they own a motorbike, 30 percent said they own a car, and 20 percent said they own neither.</p><p><b>If the statements above are true, which of the following must also be true?</b></p>",
+"ch": [
+"Half of the car owners also own a motorbike.",
+"Most motorbike owners also own a car.",
+"Exactly 10 percent of respondents own both a car and a motorbike.",
+"Exactly 30 percent of respondents own only one of the two types of vehicle.",
+"The share owning neither is greater than the share owning only a car."
+],
+"a": 2,
+"e": "Có ít nhất một loại = 80%. Cả hai = 60 + 30 − 80 = 10%. Từ đó: chỉ xe máy 50%, chỉ ô tô 20%, đúng một loại 70%. Chỉ 1/3 chủ ô tô có xe máy."
+},
+{
+"id": "v034",
+"t": "cr_inf",
+"d": 5,
+"f": "mc",
+"q": "<p>Most of the startups in an incubator that received venture funding last year were founded by teams with prior startup experience. However, most of the teams in the incubator with prior startup experience did not receive venture funding last year.</p><p><b>Which of the following can be properly inferred from the statements above?</b></p>",
+"ch": [
+"Prior startup experience reduced a team's chance of receiving venture funding.",
+"Most funded startups were founded by first-time founders.",
+"The incubator had more teams with prior startup experience than startups that received venture funding last year.",
+"The incubator had more funded startups than teams with prior experience.",
+"Most first-time founders in the incubator did not receive funding."
+],
+"a": 2,
+"e": "Gọi X = số nhóm vừa có kinh nghiệm vừa được rót vốn. \"Phần lớn nhóm được vốn có kinh nghiệm\" → X > ½·(số được vốn). \"Phần lớn nhóm có kinh nghiệm không được vốn\" → X < ½·(số có kinh nghiệm). Suy ra số có kinh nghiệm > 2X > số được vốn."
+},
+{
+"id": "v035",
+"t": "cr_inf",
+"d": 3,
+"f": "mc",
+"q": "<p>Whenever the central bank raises interest rates, the stock index falls during the following week unless corporate earnings reports released that week are strong. Last week the central bank raised interest rates, and this week the stock index rose.</p><p><b>If the statements above are true, which of the following must also be true?</b></p>",
+"ch": [
+"Corporate earnings reports released this week were strong.",
+"Strong earnings reports caused this week's rise in the index.",
+"The central bank raised rates because of rising inflation.",
+"The stock index rises whenever earnings reports are strong.",
+"The central bank will lower interest rates next month."
+],
+"a": 0,
+"e": "Quy tắc: tăng lãi suất VÀ báo cáo không mạnh → chỉ số giảm. Chỉ số không giảm → báo cáo phải mạnh (phản đảo). Không suy ra được quan hệ nhân quả hay chiều ngược lại."
+},
+{
+"id": "v041",
+"t": "cr_eval",
+"d": 3,
+"f": "mc",
+"q": "<p>A cosmetics brand reports that sales of its sunscreen rose 50 percent in the three months after it began advertising on a popular video platform. The brand concludes that the advertising was effective in increasing sales.</p><p><b>Which of the following would be most useful to know in evaluating the argument?</b></p>",
+"ch": [
+"What the average age of the platform's viewers is",
+"Whether the brand's competitors also advertise on video platforms",
+"How much the brand spent on the advertisements",
+"Whether sunscreen sales across the whole market rose by a similar amount during the same three months",
+"How many people use the video platform each month"
+],
+"a": 3,
+"e": "Cần tách tác động quảng cáo khỏi yếu tố mùa vụ: nếu cả thị trường cũng tăng 50% (mùa hè) thì quảng cáo không có tác dụng; nếu thị trường đứng yên thì quảng cáo có tác dụng. Chi phí liên quan đến \"đáng tiền\" chứ không phải \"có làm tăng doanh số\"."
+},
+{
+"id": "v042",
+"t": "cr_eval",
+"d": 4,
+"f": "mc",
+"q": "<p>A university plans to reduce its dropout rate by assigning a faculty mentor to every first-year student. In a pilot program, students who volunteered to have a mentor dropped out at half the rate of other students.</p><p><b>Which of the following would be most useful to know in evaluating the argument?</b></p>",
+"ch": [
+"Whether dropout rates differ across majors",
+"Whether the students who volunteered for mentors were more motivated to finish their degrees than typical students",
+"Whether faculty members enjoy serving as mentors",
+"Whether other universities have similar mentor programs",
+"Whether the mentors in the pilot were from the same department as their students"
+],
+"a": 1,
+"e": "Nhóm tự nguyện có thể vốn đã quyết tâm hơn (thiên lệch tự chọn). Câu trả lời \"có\" làm yếu, \"không\" làm mạnh lập luận → đó là thông tin hữu ích nhất để đánh giá."
+},
+{
+"id": "v043",
+"t": "cr_eval",
+"d": 3,
+"f": "mc",
+"q": "<p>Average rents in District 3 rose 20 percent in the two years after a new metro station opened there. A developer argues that the station caused the increase and that building apartments near future metro stations will therefore be profitable.</p><p><b>Which of the following would be most useful to know in evaluating the argument?</b></p>",
+"ch": [
+"How much it cost to build the metro station",
+"How many new metro stations are planned",
+"How many developers operate in District 3",
+"Whether residents of District 3 like the metro",
+"Whether rents in comparable districts without new metro stations also rose during the same two years"
+],
+"a": 4,
+"e": "So sánh với nhóm đối chứng: nếu khu không có ga cũng tăng 20% thì ga metro không phải nguyên nhân."
+},
+{
+"id": "v044",
+"t": "cr_eval",
+"d": 4,
+"f": "mc",
+"q": "<p>To reduce its energy costs, a factory plans to run its high-power machines only at night, when electricity rates are 40 percent lower than during the day.</p><p><b>Which of the following would be most useful to determine in evaluating whether the plan will achieve its goal?</b></p>",
+"ch": [
+"How many workers the factory employs in total",
+"Whether the extra wages and other costs of operating at night would exceed the savings on electricity",
+"Whether night-time electricity rates have been stable for a decade",
+"Whether other factories in the region operate at night",
+"Whether the machines were manufactured domestically"
+],
+"a": 1,
+"e": "Mục tiêu thực chất là giảm chi phí: nếu lương ca đêm và chi phí vận hành đêm lớn hơn khoản tiết kiệm điện thì kế hoạch không đạt mục tiêu tổng thể."
+},
+{
+"id": "v051",
+"t": "cr_bold",
+"d": 3,
+"f": "mc",
+"q": "<p>Some analysts predict that the rising price of lithium will slow the adoption of electric vehicles. <b>But battery makers have been rapidly reducing the amount of lithium needed per kilowatt-hour of storage.</b> Moreover, lithium accounts for only a small share of a battery's total cost. <b>Therefore, the lithium price increase is unlikely to significantly slow electric-vehicle adoption.</b></p><p><b>In the argument above, the two portions in <b>boldface</b> play which of the following roles?</b></p>",
+"ch": [
+"The first is a consideration that weighs against the conclusion; the second is the conclusion.",
+"The first is a prediction the argument opposes; the second is evidence for that prediction.",
+"The first is the argument's main conclusion; the second is evidence supporting it.",
+"The first is evidence supporting the argument's main conclusion; the second is that conclusion.",
+"Both are evidence offered in support of an intermediate conclusion."
+],
+"a": 3,
+"e": "Câu 2 có \"Therefore\" và bác bỏ dự đoán của các nhà phân tích → kết luận chính. Câu 1 (\"But …\") là bằng chứng hỗ trợ kết luận đó."
+},
+{
+"id": "v052",
+"t": "cr_bold",
+"d": 5,
+"f": "mc",
+"q": "<p><b>Many economists argue that raising the minimum wage reduces employment among low-skilled workers.</b> Their reasoning is that employers hire fewer workers when labor becomes more expensive. However, when Province R raised its minimum wage by 15 percent, employment among low-skilled workers actually increased, in part because higher wages reduced costly employee turnover. <b>This suggests that the economists' prediction does not hold in every labor market.</b></p><p><b>In the argument above, the two portions in <b>boldface</b> play which of the following roles?</b></p>",
+"ch": [
+"The first is a claim that the argument challenges; the second is the argument's main conclusion, which limits the scope of that claim.",
+"The first is a position the argument seeks to refute entirely; the second is evidence against that position.",
+"The first is evidence offered in support of the second.",
+"The first is the argument's main conclusion; the second qualifies that conclusion.",
+"The first is an assumption the argument accepts; the second is a prediction based on it."
+],
+"a": 0,
+"e": "Tác giả không bác bỏ hoàn toàn quan điểm của các nhà kinh tế mà chỉ nói nó \"không đúng ở mọi thị trường\" → câu 2 là kết luận, giới hạn phạm vi của câu 1. Bẫy: \"refute entirely\" quá mạnh."
+},
+{
+"id": "v053",
+"t": "cr_bold",
+"d": 4,
+"f": "mc",
+"q": "<p>City planner: Opponents of the new bike lanes claim that the lanes will hurt local shops, since customers who drive will no longer find parking. <b>Yet surveys show that most customers of these shops arrive on foot or by bicycle.</b> Admittedly, <b>a few shops, such as hardware stores, rely heavily on customers who carry bulky goods by car.</b> Overall, though, the bike lanes are likely to help, not hurt, local businesses.</p><p><b>In the argument above, the two portions in <b>boldface</b> play which of the following roles?</b></p>",
+"ch": [
+"Both are evidence supporting the planner's conclusion.",
+"The first supports the opponents' claim; the second supports the planner's conclusion.",
+"The first is an objection the planner rejects; the second is the planner's conclusion.",
+"The first is the planner's main conclusion; the second is an objection to it.",
+"The first is evidence supporting the planner's conclusion; the second is a consideration that weighs against that conclusion."
+],
+"a": 4,
+"e": "Kết luận nằm ở câu cuối (không in đậm). \"Yet surveys…\" ủng hộ kết luận; \"Admittedly…\" là điểm nhượng bộ – bất lợi cho kết luận."
+},
+{
+"id": "v054",
+"t": "cr_bold",
+"d": 4,
+"f": "mc",
+"q": "<p>Industry analyst: <b>Streaming service V lost subscribers last quarter after raising its prices.</b> Some argue that this shows V's customers are highly price-sensitive. But the loss coincided with the end of V's most popular series, and competitor W, which did not raise its prices, also lost subscribers. <b>So the price increase was probably not the main reason for V's loss of subscribers.</b></p><p><b>In the argument above, the two portions in <b>boldface</b> play which of the following roles?</b></p>",
+"ch": [
+"The first is the argument's conclusion; the second is evidence supporting it.",
+"The first is an intermediate conclusion; the second is the main conclusion.",
+"The first is a finding that the argument seeks to explain; the second is the argument's main conclusion about that finding.",
+"The first is evidence for a view that the analyst accepts; the second is evidence against that view.",
+"Both are positions that the analyst opposes."
+],
+"a": 2,
+"e": "Câu 1 là hiện tượng (mất thuê bao). Lập luận đưa ra cách giải thích và đi đến câu 2 – kết luận về nguyên nhân của hiện tượng đó."
+},
+{
+"id": "v061",
+"t": "cr_para",
+"d": 3,
+"f": "mc",
+"q": "<p>When Hanoi Brew cut the price of its iced coffee by 20 percent, the number of iced coffees it sold rose by only 10 percent. Nevertheless, the company's total profit from its stores increased.</p><p><b>Which of the following, if true, most helps to explain the situation described above?</b></p>",
+"ch": [
+"The cost of coffee beans rose during the same period.",
+"Many customers did not notice the price cut.",
+"Many customers who came in for the cheaper iced coffee also bought high-margin pastries and snacks.",
+"Competing chains also cut their coffee prices.",
+"Iced coffee is the company's most popular drink."
+],
+"a": 2,
+"e": "Doanh thu từ cà phê giảm (0,8 × 1,1 = 0,88) nhưng tổng lợi nhuận tăng → phải có nguồn lợi nhuận khác tăng: khách mua thêm bánh, đồ ăn biên lợi nhuận cao. Giá hạt cà phê tăng làm nghịch lý khó hiểu hơn."
+},
+{
+"id": "v062",
+"t": "cr_para",
+"d": 4,
+"f": "mc",
+"q": "<p>Over the past 20 years, average life expectancy in Country D has risen steadily. Over the same period, however, the average age at death recorded in D's hospitals has fallen.</p><p><b>Which of the following, if true, most helps to explain the situation described above?</b></p>",
+"ch": [
+"Over the past 20 years, a growing share of elderly people in D have died at home or in hospices, while hospitals have treated more young accident and trauma patients.",
+"D's birth rate has declined over the past 20 years.",
+"The quality of care in D's hospitals has improved.",
+"Life expectancy has also risen in D's neighboring countries.",
+"D's population has grown over the past 20 years."
+],
+"a": 0,
+"e": "Tuổi chết trung bình ở bệnh viện chỉ phản ánh những người chết trong bệnh viện. Nếu người già chuyển sang mất ở nhà/hospice và bệnh viện nhận nhiều ca trẻ tuổi hơn → tuổi TB trong bệnh viện giảm dù tuổi thọ chung tăng."
+},
+{
+"id": "v063",
+"t": "cr_para",
+"d": 5,
+"f": "mc",
+"q": "<p>In Province N, the number of reported cases of a waterborne disease rose sharply in the year after a major program to provide clean drinking water was completed.</p><p><b>Which of the following, if true, most helps to explain the situation described above?</b></p>",
+"ch": [
+"The disease can also spread through contaminated food, and food safety in Province N did not change.",
+"Rainfall in Province N was close to average that year.",
+"Neighboring provinces reported fewer cases than Province N.",
+"The program also established free clinics that tested residents for the disease, identifying many cases that previously would have gone unreported.",
+"The program cost far more than originally budgeted."
+],
+"a": 3,
+"e": "Số ca \"được báo cáo\" tăng có thể do phát hiện tốt hơn chứ không phải bệnh nhiều hơn. Lây qua thực phẩm chỉ giải thích vì sao không giảm, không giải thích vì sao tăng mạnh."
+},
+{
+"id": "v101",
+"t": "rc_main",
+"d": 3,
+"f": "mc",
+"p": "rc1",
+"q": "<b>The primary purpose of the passage is to</b>",
+"ch": [
+"explain why investors prefer ride-hailing companies to other platforms",
+"qualify a widely held view about digital platforms by identifying a condition that limits it",
+"recommend that platforms take steps to prevent multi-homing",
+"compare the profitability of professional networking sites with that of ride-hailing apps",
+"argue that network effects do not exist in digital markets"
+],
+"a": 1,
+"e": "Đoạn 1 nêu quan điểm phổ biến (winner-take-all), đoạn 2–3 chỉ ra multi-homing làm quan điểm đó không đúng ở mọi thị trường, nhưng vẫn thừa nhận quy mô có lợi thế → \"qualify\" (điều chỉnh, giới hạn). Tác giả nói hiệu ứng mạng \"still matter\" nên phương án phủ nhận nó là sai."
+},
+{
+"id": "v102",
+"t": "rc_det",
+"d": 3,
+"f": "mc",
+"p": "rc1",
+"q": "<b>According to the passage, in markets where multi-homing is common, larger platforms retain which of the following advantages?</b>",
+"ch": [
+"Exclusive contracts with the most active drivers",
+"Access to more capital from investors",
+"The ability to lock users in through network effects",
+"The ability to charge higher prices than smaller rivals",
+"The ability to spread fixed costs over more transactions"
+],
+"a": 4,
+"e": "Câu \"Larger platforms can still spread fixed costs, such as software development, over more transactions\" ở đoạn 3."
+},
+{
+"id": "v103",
+"t": "rc_inf",
+"d": 4,
+"f": "mc",
+"p": "rc1",
+"q": "<b>The passage suggests that professional networking sites differ from ride-hailing apps in that users of networking sites</b>",
+"ch": [
+"are more likely to use several sites at once",
+"would lose something of value by moving to a competing site",
+"benefit less from network effects",
+"are more attractive to investors seeking rapid growth",
+"are less sensitive to differences in price"
+],
+"a": 1,
+"e": "Danh bạ và lời giới thiệu tích lũy \"cannot easily be transferred\" → chuyển sang nền tảng khác sẽ mất giá trị đó, tức multi-homing tốn kém."
+},
+{
+"id": "v104",
+"t": "rc_inf",
+"d": 5,
+"f": "mc",
+"p": "rc1",
+"q": "<b>The author would most likely agree with which of the following statements about the investors described in the first paragraph?</b>",
+"ch": [
+"Their strategy was more successful for ride-hailing than for professional networking.",
+"They failed to recognize that network effects exist.",
+"Their investments will eventually produce monopolies in food delivery.",
+"Their strategy rested on an assumption that does not hold in all platform markets.",
+"Their strategy was justified in every platform market."
+],
+"a": 3,
+"e": "Nhà đầu tư dựa vào logic winner-take-all; tác giả cho rằng logic này không đúng ở thị trường có multi-homing (như gọi xe) nhưng có thể đúng ở mạng nghề nghiệp. Phương án \"gọi xe thành công hơn\" đi ngược ý tác giả."
+},
+{
+"id": "v111",
+"t": "rc_main",
+"d": 4,
+"f": "mc",
+"p": "rc2",
+"q": "<b>The passage is primarily concerned with</b>",
+"ch": [
+"explaining why mangroves store large amounts of carbon and discussing implications for how they are conserved and restored",
+"describing how soil microbes decompose organic matter",
+"criticizing the expansion of shrimp farming in coastal areas",
+"comparing the biodiversity of mangroves with that of upland rainforests",
+"arguing that mangrove restoration projects should be abandoned"
+],
+"a": 0,
+"e": "Đoạn 1: vì sao lưu trữ carbon; đoạn 2: hệ quả khi phá rừng → ưu tiên bảo vệ; đoạn 3: cách phục hồi hiệu quả. \"Abandoned\" quá mạnh vì tác giả còn nêu cách phục hồi tốt hơn."
+},
+{
+"id": "v112",
+"t": "rc_det",
+"d": 3,
+"f": "mc",
+"p": "rc2",
+"q": "<b>According to the passage, most of the carbon stored in mangrove forests is found in</b>",
+"ch": [
+"the surrounding seawater",
+"the leaves of the trees",
+"the microbes that decompose organic material",
+"the trunks of the trees",
+"the soil"
+],
+"a": 4,
+"e": "\"…most of it in the soil rather than in the trees themselves.\""
+},
+{
+"id": "v113",
+"t": "rc_inf",
+"d": 4,
+"f": "mc",
+"p": "rc2",
+"q": "<b>It can be inferred from the passage that some mangrove planting projects fail because</b>",
+"ch": [
+"funders withdraw support before the seedlings mature",
+"seeds from nearby forests outcompete the planted seedlings",
+"seedlings are placed in locations whose conditions had prevented mangroves from growing there",
+"runoff from shrimp ponds poisons the seedlings",
+"the soil at the planting sites contains too much oxygen"
+],
+"a": 2,
+"e": "Bãi bùn \"flooded too deeply or too long… sites that lacked mangroves for exactly that reason\" → điều kiện vốn đã không phù hợp."
+},
+{
+"id": "v114",
+"t": "rc_inf",
+"d": 5,
+"f": "mc",
+"p": "rc2",
+"q": "<b>The author mentions \"visible, easily counted results\" most likely in order to</b>",
+"ch": [
+"contrast mangroves with upland rainforests",
+"praise funders for demanding measurable outcomes",
+"suggest a reason why a less effective approach to restoration remains popular",
+"argue that counting seedlings accurately measures carbon storage",
+"show that planting projects usually succeed"
+],
+"a": 2,
+"e": "Câu hỏi về chức năng: chi tiết này giải thích vì sao dự án trồng cây (kém hiệu quả hơn khôi phục dòng triều) vẫn phổ biến – vì dễ khoe kết quả với nhà tài trợ."
+},
+{
+"id": "v121",
+"t": "rc_main",
+"d": 4,
+"f": "mc",
+"p": "rc3",
+"q": "<b>The primary purpose of the passage is to</b>",
+"ch": [
+"assess a celebrated policy by noting its unintended consequences while affirming its overall benefit",
+"explain why workers withdraw retirement savings when changing jobs",
+"argue that automatic enrollment should be replaced by opt-in systems",
+"present evidence that nudges restrict individual freedom",
+"trace the history of employer-sponsored retirement plans"
+],
+"a": 0,
+"e": "Đoạn 2 nêu hệ quả ngoài ý muốn, đoạn 3 khẳng định \"None of this means… has failed\" và tác động ròng vẫn tích cực → đánh giá cân bằng."
+},
+{
+"id": "v122",
+"t": "rc_det",
+"d": 3,
+"f": "mc",
+"p": "rc3",
+"q": "<b>According to the passage, employers often set the default contribution rate low in order to</b>",
+"ch": [
+"encourage workers to withdraw balances",
+"reduce their own matching contributions",
+"comply with government regulations",
+"avoid discouraging workers from participating",
+"make automatic escalation possible"
+],
+"a": 3,
+"e": "\"…which employers often set low… to avoid discouraging participation.\" Phương án giảm chi phí đóng góp đối ứng nghe hợp lý ngoài đời nhưng đoạn văn không nói."
+},
+{
+"id": "v123",
+"t": "rc_inf",
+"d": 5,
+"f": "mc",
+"p": "rc3",
+"q": "<b>The passage implies which of the following about workers who would have chosen a relatively high contribution rate under an opt-in system?</b>",
+"ch": [
+"They were the workers most likely to withdraw their balances.",
+"Automatic enrollment may have reduced the amount they saved.",
+"They made up the majority of automatically enrolled workers.",
+"They were the most likely to opt out of automatic enrollment.",
+"They prefer automatic escalation to a fixed default rate."
+],
+"a": 1,
+"e": "\"…ended up saving less than they otherwise would have\" → mặc định thấp kéo mức tiết kiệm của họ xuống. \"Majority\" không có căn cứ (chỉ là \"some\")."
+},
+{
+"id": "v124",
+"t": "rc_inf",
+"d": 4,
+"f": "mc",
+"p": "rc3",
+"q": "<b>The author mentions \"automatic escalation\" primarily as</b>",
+"ch": [
+"an example of a policy that restricts workers' freedom",
+"a policy that has replaced automatic enrollment",
+"a cause of workers' withdrawing their balances",
+"evidence that nudges generally fail",
+"a response to one limitation of automatic enrollment described earlier in the passage"
+],
+"a": 4,
+"e": "Hạn chế: người lao động mắc kẹt ở mức đóng mặc định thấp. Tự động tăng 1 điểm % mỗi năm giải quyết đúng vấn đề đó, và vẫn đi kèm (không thay thế) tự động ghi danh."
+},
+{
+"id": "v131",
+"t": "rc_main",
+"d": 4,
+"f": "mc",
+"p": "rc4",
+"q": "<b>The passage is primarily concerned with</b>",
+"ch": [
+"arguing that the importance of the shipping container has been overstated",
+"explaining why the economic benefits of an innovation took a long time to appear",
+"comparing the efficiency of ports in different countries",
+"criticizing government involvement in the shipping industry",
+"describing how container cranes were engineered"
+],
+"a": 1,
+"e": "Trọng tâm: container có lợi ích rõ nhưng hơn 10 năm mới phát huy – vì cả hệ thống phải thay đổi. Tác giả không nói container bị thổi phồng."
+},
+{
+"id": "v132",
+"t": "rc_det",
+"d": 3,
+"f": "mc",
+"p": "rc4",
+"q": "<b>According to the passage, which of the following helped break the deadlock among shippers and ports?</b>",
+"ch": [
+"The elimination of customs procedures",
+"Lower wages for dockworkers",
+"Improvements in the strength of steel",
+"Agreements on standard container dimensions",
+"The introduction of faster ships"
+],
+"a": 3,
+"e": "\"Agreements on standard container dimensions… helped break this deadlock, as did large government shipping contracts.\""
+},
+{
+"id": "v133",
+"t": "rc_inf",
+"d": 5,
+"f": "mc",
+"p": "rc4",
+"q": "<b>The passage suggests that a port considering an investment in container cranes in the late 1950s</b>",
+"ch": [
+"had little incentive to invest unless enough shippers were already using containers",
+"could not obtain cranes capable of lifting containers",
+"was almost certain to profit from the investment",
+"was required by law to adopt the new system",
+"opposed agreements on standard container sizes"
+],
+"a": 0,
+"e": "\"…ports had little reason to build expensive cranes until enough shippers used containers.\" Tác giả cũng nói vấn đề \"not primarily technological\" nên phương án thiếu cần cẩu là sai."
+},
+{
+"id": "v134",
+"t": "rc_inf",
+"d": 5,
+"f": "mc",
+"p": "rc4",
+"q": "<b>The final paragraph functions primarily to</b>",
+"ch": [
+"propose a policy for speeding the adoption of new technologies",
+"question the methods used by economic historians",
+"restate the opening claim without qualification",
+"introduce evidence that contradicts the earlier paragraphs",
+"draw a general conclusion from the specific case discussed earlier"
+],
+"a": 4,
+"e": "Từ ví dụ container, đoạn cuối khái quát thành bài học chung về độ trễ năng suất của công nghệ mới."
+}
+]
+}

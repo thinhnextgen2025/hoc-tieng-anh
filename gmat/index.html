@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn GMAT Focus</title>
+<meta name="theme-color" content="#1e3a8a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">🎯 <b>Ôn GMAT Focus</b> <span id="hdrTarget"></span></div></header>
+<main id="main"><div class="card center muted">Đang tải ngân hàng câu hỏi…</div></main>
+<nav>
+  <button data-tab="home"><i>🏠</i>Hôm nay</button>
+  <button data-tab="prac"><i>🎯</i>Luyện tập</button>
+  <button data-tab="prog"><i>📈</i>Tiến độ</button>
+  <button data-tab="lib"><i>📚</i>Chiến lược</button>
+  <button data-tab="set"><i>⚙️</i>Cài đặt</button>
+</nav>
+<section id="run">
+  <div class="runtop"><button id="runClose" aria-label="Đóng">✕</button><span id="runTitle"></span><span id="runTimer" class="timer"></span></div>
+  <div class="bar run"><i id="runBar"></i></div>
+  <div id="stage"></div>
+</section>
+<div id="modal" onclick="if(event.target===this)closeModal()"></div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

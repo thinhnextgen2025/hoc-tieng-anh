@@ -1,0 +1,9 @@
+{
+ "version": "2026-12-05",
+ "packs": [
+  "notes.json",
+  "quant-1.json",
+  "verbal-1.json",
+  "di-1.json"
+ ]
+}

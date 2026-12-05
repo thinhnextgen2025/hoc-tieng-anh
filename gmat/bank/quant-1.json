@@ -1,0 +1,964 @@
+{
+"questions": [
+{
+"id": "q001",
+"t": "q_num",
+"d": 3,
+"f": "mc",
+"q": "If n is a positive integer and n² is divisible by 72, what is the largest positive integer that <b>must</b> divide n?",
+"ch": [
+"6",
+"12",
+"24",
+"36",
+"72"
+],
+"a": 1,
+"e": "72 = 2³·3². Để n² chia hết cho 2³ thì n phải có ít nhất 2² (vì số mũ trong n² luôn chẵn → cần 2⁴ ≥ 2³). Tương tự n cần 3¹. Vậy n luôn chia hết cho 2²·3 = <b>12</b>. Ví dụ n = 12: n² = 144 = 2·72 ✓, nên không thể chắc chắn chia hết cho 24."
+},
+{
+"id": "q002",
+"t": "q_num",
+"d": 4,
+"f": "mc",
+"q": "How many positive divisors does 720 have?",
+"ch": [
+"24",
+"28",
+"30",
+"32",
+"36"
+],
+"a": 2,
+"e": "720 = 2⁴·3²·5¹ → số ước = (4+1)(2+1)(1+1) = <b>30</b>. Mẹo: phân tích thừa số nguyên tố rồi nhân (số mũ + 1)."
+},
+{
+"id": "q003",
+"t": "q_num",
+"d": 3,
+"f": "mc",
+"q": "What is the remainder when 7<sup>83</sup> is divided by 5?",
+"ch": [
+"0",
+"1",
+"2",
+"3",
+"4"
+],
+"a": 3,
+"e": "7 ≡ 2 (mod 5). Lũy thừa của 2 mod 5 lặp chu kỳ 4: 2, 4, 3, 1. 83 = 4·20 + 3 → lấy phần tử thứ 3 = <b>3</b>."
+},
+{
+"id": "q004",
+"t": "q_num",
+"d": 4,
+"f": "mc",
+"q": "When the positive integer n is divided by 6, the remainder is 4. When n is divided by 15, the remainder is 7. What is the remainder when n is divided by 30?",
+"ch": [
+"4",
+"7",
+"13",
+"22",
+"28"
+],
+"a": 3,
+"e": "n ≡ 7 (mod 15) → n mod 30 là 7 hoặc 22. Kiểm tra mod 6: 7 → dư 1 (loại), 22 → dư 4 ✓. Đáp án <b>22</b>."
+},
+{
+"id": "q005",
+"t": "q_num",
+"d": 4,
+"f": "mc",
+"q": "How many zeros are at the end of the integer 125! (the product of the integers from 1 to 125)?",
+"ch": [
+"25",
+"30",
+"31",
+"32",
+"36"
+],
+"a": 2,
+"e": "Số 0 tận cùng = số thừa số 5: ⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = <b>31</b>. Bẫy: quên các bội của 25 và 125 → 25."
+},
+{
+"id": "q006",
+"t": "q_num",
+"d": 5,
+"f": "mc",
+"q": "What is the greatest integer k for which 20! is divisible by 12<sup>k</sup>?",
+"ch": [
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+"a": 2,
+"e": "12ᵏ = 2²ᵏ·3ᵏ. Trong 20!: số mũ của 2 = 10+5+2+1 = 18 → k ≤ 9; số mũ của 3 = 6+2 = 8 → k ≤ 8. Lấy giới hạn nhỏ hơn: <b>8</b>."
+},
+{
+"id": "q007",
+"t": "q_num",
+"d": 4,
+"f": "mc",
+"q": "If p is a prime number greater than 3, what is the remainder when p² is divided by 12?",
+"ch": [
+"0",
+"1",
+"4",
+"7",
+"It cannot be determined"
+],
+"a": 1,
+"e": "Số nguyên tố > 3 có dạng 6k ± 1 → p² = 36k² ± 12k + 1 ≡ 1 (mod 12). Thử nhanh: 5² = 25 → dư 1; 7² = 49 → dư 1. Đáp án <b>1</b>."
+},
+{
+"id": "q008",
+"t": "q_num",
+"d": 4,
+"f": "mc",
+"q": "The greatest common divisor of the positive integer x and 36 is 12, and the least common multiple of x and 36 is 180. What is x?",
+"ch": [
+"24",
+"48",
+"60",
+"72",
+"90"
+],
+"a": 2,
+"e": "Với hai số nguyên dương: ƯCLN × BCNN = tích hai số → 36x = 12·180 = 2160 → x = <b>60</b>. Kiểm tra: ƯCLN(60,36) = 12 ✓, BCNN = 180 ✓."
+},
+{
+"id": "q009",
+"t": "q_num",
+"d": 4,
+"f": "mc",
+"q": "What is the sum of all two-digit positive integers that leave a remainder of 3 when divided by 7?",
+"ch": [
+"572",
+"624",
+"676",
+"728",
+"741"
+],
+"a": 2,
+"e": "Các số: 10, 17, …, 94 (94 = 7·13 + 3). Số số hạng = (94−10)/7 + 1 = 13. Tổng = 13 × (10+94)/2 = 13 × 52 = <b>676</b>."
+},
+{
+"id": "q010",
+"t": "q_num",
+"d": 5,
+"f": "mc",
+"q": "If n = 3<sup>8</sup> − 2<sup>8</sup>, which of the following is NOT a factor of n?",
+"ch": [
+"5",
+"13",
+"35",
+"65",
+"97"
+],
+"a": 2,
+"e": "Hiệu hai bình phương: 3⁸−2⁸ = (3⁴−2⁴)(3⁴+2⁴) = 65·97 = 5·13·97. Không có thừa số 7 nên <b>35</b> không phải ước. Mẹo: thấy aⁿ−bⁿ với n chẵn → tách hiệu hai bình phương thay vì tính."
+},
+{
+"id": "q011",
+"t": "q_num",
+"d": 3,
+"f": "mc",
+"q": "If x is an integer and 2<sup>x</sup> · 5<sup>x−2</sup> = 400,000, what is x?",
+"ch": [
+"5",
+"6",
+"7",
+"8",
+"9"
+],
+"a": 2,
+"e": "2ˣ·5ˣ⁻² = 2²·(2ˣ⁻²·5ˣ⁻²) = 4·10ˣ⁻². Mà 400,000 = 4·10⁵ → x − 2 = 5 → x = <b>7</b>."
+},
+{
+"id": "q012",
+"t": "q_num",
+"d": 5,
+"f": "mc",
+"q": "How many integers from 1 to 1,000, inclusive, are divisible by none of 2, 3, and 5?",
+"ch": [
+"233",
+"266",
+"267",
+"300",
+"334"
+],
+"a": 1,
+"e": "Bao hàm – loại trừ: chia hết cho 2: 500, cho 3: 333, cho 5: 200; cho 6: 166, 10: 100, 15: 66; cho 30: 33. Hợp = 500+333+200−166−100−66+33 = 734. Không chia hết cho số nào: 1000 − 734 = <b>266</b>."
+},
+{
+"id": "q101",
+"t": "q_pct",
+"d": 2,
+"f": "mc",
+"q": "The price of a jacket is increased by 25% and then the new price is decreased by 20%. Compared with the original price, the final price is",
+"ch": [
+"5% lower",
+"1% lower",
+"unchanged",
+"1% higher",
+"5% higher"
+],
+"a": 2,
+"e": "Nhân hệ số: 1,25 × 0,8 = 1,00 → <b>không đổi</b>. Không được cộng trừ phần trăm trực tiếp (+25 − 20 = +5 là bẫy)."
+},
+{
+"id": "q102",
+"t": "q_pct",
+"d": 3,
+"f": "mc",
+"q": "A store's revenue from a product rose 20% while the number of units sold fell 10%. By approximately what percent did the average price per unit change?",
+"ch": [
+"10% increase",
+"22% increase",
+"30% increase",
+"33⅓% increase",
+"40% increase"
+],
+"a": 3,
+"e": "Giá TB = doanh thu / số lượng → hệ số 1,2 / 0,9 = 1,333… → tăng <b>33⅓%</b>."
+},
+{
+"id": "q103",
+"t": "q_pct",
+"d": 4,
+"f": "mc",
+"q": "In a class, the ratio of boys to girls is 3 : 5. After 6 more boys join the class, the ratio becomes 3 : 4. How many girls are in the class?",
+"ch": [
+"24",
+"32",
+"40",
+"45",
+"48"
+],
+"a": 2,
+"e": "Đặt nam = 3k, nữ = 5k. (3k+6)/5k = 3/4 → 12k + 24 = 15k → k = 8 → nữ = <b>40</b>."
+},
+{
+"id": "q104",
+"t": "q_pct",
+"d": 3,
+"f": "mc",
+"q": "The average (arithmetic mean) of 9 numbers is 20. The average of the first 5 numbers is 18, and the average of the last 5 numbers is 24. What is the fifth number?",
+"ch": [
+"24",
+"26",
+"28",
+"30",
+"32"
+],
+"a": 3,
+"e": "Tổng 9 số = 180; tổng 5 số đầu = 90; tổng 5 số cuối = 120. Số thứ 5 bị đếm hai lần: 90 + 120 − 180 = <b>30</b>."
+},
+{
+"id": "q105",
+"t": "q_pct",
+"d": 5,
+"f": "mc",
+"q": "For the list 3, 7, 8, 12, x, the mean equals the median. If x is an integer, what is the sum of all possible values of x?",
+"ch": [
+"10",
+"15",
+"17.5",
+"22.5",
+"25"
+],
+"a": 1,
+"e": "Tổng = 30 + x, TB = (30+x)/5. Trường hợp x ≤ 7: trung vị 7 → x = 5 ✓. 7 ≤ x ≤ 8: trung vị x → x = 7,5 (không nguyên, loại). x ≥ 8: trung vị 8 → x = 10 ✓. Tổng = 5 + 10 = <b>15</b>. Bẫy: quên điều kiện \"x là số nguyên\" → 22,5."
+},
+{
+"id": "q106",
+"t": "q_pct",
+"d": 3,
+"f": "mc",
+"q": "Each number in a data set is multiplied by 3 and then increased by 5. How does the standard deviation of the new data set compare with that of the original?",
+"ch": [
+"It is unchanged",
+"It is 5 greater",
+"It is 3 times as large",
+"It is 3 times as large plus 5",
+"It is 9 times as large"
+],
+"a": 2,
+"e": "Cộng một hằng số chỉ dịch chuyển dữ liệu, không làm đổi độ lệch chuẩn. Nhân với 3 làm khoảng cách tới TB gấp 3 → SD gấp <b>3 lần</b> (phương sai mới gấp 9)."
+},
+{
+"id": "q107",
+"t": "q_pct",
+"d": 3,
+"f": "mc",
+"q": "An investment of $10,000 earns 10% annual interest compounded semiannually. How much more interest does it earn in one year than it would at 10% simple annual interest?",
+"ch": [
+"$0",
+"$25",
+"$50",
+"$100",
+"$250"
+],
+"a": 1,
+"e": "Kép nửa năm: 10.000 × 1,05² = 11.025 → lãi 1.025. Lãi đơn: 1.000. Chênh <b>$25</b>."
+},
+{
+"id": "q108",
+"t": "q_pct",
+"d": 4,
+"f": "mc",
+"q": "At a company, 40% of employees are managers. 30% of the managers and 60% of the non-managers work remotely. What percent of the remote workers are managers?",
+"ch": [
+"12%",
+"20%",
+"25%",
+"30%",
+"40%"
+],
+"a": 2,
+"e": "Giả sử 100 người: quản lý làm từ xa = 40×0,3 = 12; không phải quản lý = 60×0,6 = 36. Tổng 48 → 12/48 = <b>25%</b>."
+},
+{
+"id": "q109",
+"t": "q_pct",
+"d": 4,
+"f": "mc",
+"q": "A dealer sold two items for $1,200 each, making a 20% profit on one and a 20% loss on the other, each relative to cost. What was the dealer's overall result?",
+"ch": [
+"No gain or loss",
+"A loss of $100",
+"A loss of $96",
+"A gain of $100",
+"A loss of $200"
+],
+"a": 1,
+"e": "Giá vốn món lãi: 1200/1,2 = 1000; món lỗ: 1200/0,8 = 1500. Tổng vốn 2500, thu 2400 → <b>lỗ $100</b>. Bẫy: nghĩ ±20% triệt tiêu."
+},
+{
+"id": "q110",
+"t": "q_pct",
+"d": 2,
+"f": "mc",
+"q": "If a : b = 2 : 3 and b : c = 4 : 5, what is a : c?",
+"ch": [
+"2 : 5",
+"8 : 15",
+"6 : 15",
+"4 : 5",
+"10 : 12"
+],
+"a": 1,
+"e": "Quy b về cùng số: a : b = 8 : 12, b : c = 12 : 15 → a : c = <b>8 : 15</b>."
+},
+{
+"id": "q111",
+"t": "q_pct",
+"d": 5,
+"f": "mc",
+"q": "A list of 7 positive integers has a median of 10 and a mean of 12. What is the greatest possible value of the largest integer in the list?",
+"ch": [
+"48",
+"51",
+"54",
+"61",
+"63"
+],
+"a": 1,
+"e": "Tổng = 84. Muốn số lớn nhất lớn nhất thì các số khác nhỏ nhất: 3 số dưới trung vị = 1, 1, 1; trung vị 10; 2 số trên trung vị nhỏ nhất là 10, 10. Số lớn nhất = 84 − 3 − 10 − 20 = <b>51</b>."
+},
+{
+"id": "q112",
+"t": "q_pct",
+"d": 3,
+"f": "mc",
+"q": "A company's profit rose from $80 million in 2024 to $92 million in 2025. If profit grows by the same percent from 2025 to 2026, what will the 2026 profit be, in millions of dollars?",
+"ch": [
+"102",
+"104",
+"105.8",
+"106.5",
+"108"
+],
+"a": 2,
+"e": "Tăng 12/80 = 15%. 92 × 1,15 = <b>105,8</b>. Bẫy: cộng thêm 12 triệu → 104."
+},
+{
+"id": "q201",
+"t": "q_alg",
+"d": 2,
+"f": "mc",
+"q": "If 3x − 2y = 7 and x + 4y = 7, what is x + y?",
+"ch": [
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"a": 2,
+"e": "Từ x = 7 − 4y thế vào: 21 − 12y − 2y = 7 → y = 1, x = 3 → x + y = <b>4</b>."
+},
+{
+"id": "q202",
+"t": "q_alg",
+"d": 4,
+"f": "mc",
+"q": "For how many integer values of x is |x − 3| + |x + 2| ≤ 9?",
+"ch": [
+"8",
+"9",
+"10",
+"11",
+"12"
+],
+"a": 2,
+"e": "|x−3| + |x+2| là tổng khoảng cách từ x tới 3 và −2. Với −2 ≤ x ≤ 3 tổng = 5 ≤ 9 ✓. x > 3: 2x − 1 ≤ 9 → x ≤ 5. x < −2: 1 − 2x ≤ 9 → x ≥ −4. Vậy −4 ≤ x ≤ 5 → <b>10</b> số nguyên."
+},
+{
+"id": "q203",
+"t": "q_alg",
+"d": 3,
+"f": "mc",
+"q": "The two roots of x² − 5x + k = 0 differ by 3. What is the value of k?",
+"ch": [
+"−4",
+"2",
+"4",
+"6",
+"9/4"
+],
+"a": 2,
+"e": "Gọi nghiệm r và r + 3: tổng 2r + 3 = 5 → r = 1, nghiệm 1 và 4 → k = tích = <b>4</b>."
+},
+{
+"id": "q204",
+"t": "q_alg",
+"d": 5,
+"f": "mc",
+"q": "If f(x) = x² − 4x, for how many real numbers x does f(f(x)) = 0?",
+"ch": [
+"1",
+"2",
+"3",
+"4",
+"6"
+],
+"a": 3,
+"e": "f(y) = 0 ⇔ y = 0 hoặc y = 4. Giải x² − 4x = 0 → x = 0, 4. Giải x² − 4x = 4 → x = 2 ± 2√2 (2 nghiệm khác). Tổng <b>4</b> nghiệm."
+},
+{
+"id": "q205",
+"t": "q_alg",
+"d": 3,
+"f": "mc",
+"q": "If 4<sup>x+1</sup> = 8<sup>x−1</sup>, what is x?",
+"ch": [
+"1",
+"3",
+"4",
+"5",
+"7"
+],
+"a": 3,
+"e": "Đưa về cơ số 2: 2²ˣ⁺² = 2³ˣ⁻³ → 2x + 2 = 3x − 3 → x = <b>5</b>."
+},
+{
+"id": "q206",
+"t": "q_alg",
+"d": 4,
+"f": "mc",
+"q": "If −1 < x < 0, which of the following must be the greatest?",
+"ch": [
+"x",
+"x²",
+"x³",
+"−x³",
+"1/x"
+],
+"a": 1,
+"e": "Thử x = −0,5: x = −0,5; x² = 0,25; x³ = −0,125; −x³ = 0,125; 1/x = −2. Vì |x| < 1 nên x² > |x³| = −x³. Lớn nhất: <b>x²</b>."
+},
+{
+"id": "q207",
+"t": "q_alg",
+"d": 3,
+"f": "mc",
+"q": "How many integers x satisfy −3 ≤ 2 − 5x < 12?",
+"ch": [
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"a": 1,
+"e": "Trừ 2: −5 ≤ −5x < 10. Chia −5 (đổi chiều): −2 < x ≤ 1 → x = −1, 0, 1 → <b>3</b> số."
+},
+{
+"id": "q208",
+"t": "q_alg",
+"d": 4,
+"f": "mc",
+"q": "In a sequence, a₁ = 3 and aₙ = aₙ₋₁ + 2n for every n ≥ 2. What is a₁₀?",
+"ch": [
+"103",
+"109",
+"111",
+"113",
+"121"
+],
+"a": 2,
+"e": "a₁₀ = 3 + 2(2 + 3 + … + 10) = 3 + 2·54 = <b>111</b>."
+},
+{
+"id": "q209",
+"t": "q_alg",
+"d": 3,
+"f": "mc",
+"q": "If xy ≠ 0 and (x + y)² = (x − y)² + 48, what is xy?",
+"ch": [
+"4",
+"6",
+"12",
+"24",
+"48"
+],
+"a": 2,
+"e": "(x+y)² − (x−y)² = 4xy = 48 → xy = <b>12</b>."
+},
+{
+"id": "q210",
+"t": "q_alg",
+"d": 5,
+"f": "mc",
+"q": "If x > 0 and x + 1/x = 4, what is x³ + 1/x³?",
+"ch": [
+"48",
+"52",
+"56",
+"60",
+"64"
+],
+"a": 1,
+"e": "(x + 1/x)³ = x³ + 1/x³ + 3(x + 1/x) → 64 = x³ + 1/x³ + 12 → <b>52</b>. Không cần tìm x."
+},
+{
+"id": "q211",
+"t": "q_alg",
+"d": 3,
+"f": "mc",
+"q": "A line passes through the points (2, 5) and (6, −3). At what x-value does the line cross the x-axis?",
+"ch": [
+"3.5",
+"4",
+"4.5",
+"5",
+"9"
+],
+"a": 2,
+"e": "Hệ số góc = (−3−5)/(6−2) = −2 → y = −2x + 9. y = 0 → x = <b>4,5</b>."
+},
+{
+"id": "q212",
+"t": "q_alg",
+"d": 4,
+"f": "mc",
+"q": "If √(x + 7) = x − 5, what is the value of x?",
+"ch": [
+"2",
+"9",
+"2 or 9",
+"11",
+"There is no solution"
+],
+"a": 1,
+"e": "Bình phương: x + 7 = x² − 10x + 25 → x² − 11x + 18 = 0 → x = 2 hoặc 9. Thử lại: x = 2 cho vế phải −3 < 0 (loại). Chỉ <b>x = 9</b>. Luôn thử lại nghiệm khi bình phương hai vế."
+},
+{
+"id": "q213",
+"t": "q_alg",
+"d": 3,
+"f": "mc",
+"q": "If x² + y² = 29 and xy = 10, which of the following could be the value of x − y?",
+"ch": [
+"1",
+"3",
+"5",
+"7",
+"9"
+],
+"a": 1,
+"e": "(x − y)² = x² + y² − 2xy = 29 − 20 = 9 → x − y = ±3. Đáp án <b>3</b>."
+},
+{
+"id": "q301",
+"t": "q_word",
+"d": 2,
+"f": "mc",
+"q": "Worker A can complete a job in 6 hours, and worker B can complete the same job in 9 hours. Working together at these rates, how many hours will they take?",
+"ch": [
+"3",
+"3.6",
+"4",
+"4.5",
+"7.5"
+],
+"a": 1,
+"e": "Năng suất chung = 1/6 + 1/9 = 5/18 việc/giờ → thời gian = 18/5 = <b>3,6</b> giờ."
+},
+{
+"id": "q302",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "Pipe A can fill a tank in 4 hours, and drain B can empty the full tank in 6 hours. The tank is half full when both are opened. How many hours will it take to fill the tank?",
+"ch": [
+"3",
+"4",
+"5",
+"6",
+"12"
+],
+"a": 3,
+"e": "Năng suất ròng = 1/4 − 1/6 = 1/12 bể/giờ. Cần thêm 1/2 bể → 6 giờ. Đáp án <b>6</b>."
+},
+{
+"id": "q303",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "A driver travels 120 km at 60 km/h and returns along the same route at 40 km/h. What is the average speed for the round trip, in km/h?",
+"ch": [
+"45",
+"48",
+"50",
+"52",
+"55"
+],
+"a": 1,
+"e": "Tốc độ TB = tổng quãng đường / tổng thời gian = 240 / (2 + 3) = <b>48</b>. Bẫy: lấy TB cộng (50)."
+},
+{
+"id": "q304",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "Two trains 300 km apart travel toward each other at 70 km/h and 80 km/h. A drone flies at 100 km/h back and forth between them until they meet. What total distance does the drone fly, in km?",
+"ch": [
+"150",
+"200",
+"240",
+"300",
+"400"
+],
+"a": 1,
+"e": "Hai tàu gặp nhau sau 300/(70+80) = 2 giờ. Drone bay suốt 2 giờ → <b>200 km</b>. Không cần tính từng chặng."
+},
+{
+"id": "q305",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "How many liters of a 50% alcohol solution must be added to 30 liters of a 20% alcohol solution to produce a 30% alcohol solution?",
+"ch": [
+"10",
+"12",
+"15",
+"18",
+"20"
+],
+"a": 2,
+"e": "0,2·30 + 0,5x = 0,3(30 + x) → 6 + 0,5x = 9 + 0,3x → x = <b>15</b>. Mẹo cân bằng: 20% cách đích 10, 50% cách đích 20 → tỉ lệ thể tích 2 : 1 → 30 : 15."
+},
+{
+"id": "q306",
+"t": "q_word",
+"d": 4,
+"f": "mc",
+"q": "Machines A and B working together can finish a job in 12 days. Machine A works alone for 5 days, then B joins, and together they finish the job in 9 more days. How many days would A take to do the job alone?",
+"ch": [
+"15",
+"18",
+"20",
+"24",
+"30"
+],
+"a": 2,
+"e": "Trong 9 ngày làm chung xong 9/12 = 3/4 việc. Vậy 5 ngày A làm 1/4 việc → A cần <b>20</b> ngày."
+},
+{
+"id": "q307",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "A shop buys shirts for $12 each, marks them up 50%, and then sells them at a 20% discount off the marked price. What is the profit as a percent of cost?",
+"ch": [
+"10%",
+"15%",
+"20%",
+"25%",
+"30%"
+],
+"a": 2,
+"e": "Giá niêm yết 18, bán 18 × 0,8 = 14,4 → lãi 2,4/12 = <b>20%</b>."
+},
+{
+"id": "q308",
+"t": "q_word",
+"d": 4,
+"f": "mc",
+"q": "Two runners start at the same point on a 400-meter circular track and run in opposite directions at 5 m/s and 3 m/s. How many times do they meet during the first 10 minutes, not counting the start?",
+"ch": [
+"10",
+"11",
+"12",
+"15",
+"20"
+],
+"a": 2,
+"e": "Ngược chiều → tốc độ tương đối 8 m/s, cứ 400/8 = 50 giây gặp một lần. 600/50 = <b>12</b> lần."
+},
+{
+"id": "q309",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "Five years ago, Lan was 3 times as old as Minh. Five years from now, Lan will be twice as old as Minh. How old is Lan now?",
+"ch": [
+"25",
+"30",
+"35",
+"40",
+"45"
+],
+"a": 2,
+"e": "L − 5 = 3(M − 5) và L + 5 = 2(M + 5) → L = 3M − 10 → 3M − 5 = 2M + 10 → M = 15, L = <b>35</b>."
+},
+{
+"id": "q310",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "Hùng invested part of $20,000 at 6% simple annual interest and the rest at 9%. The total annual interest was $1,500. How much did he invest at 9%?",
+"ch": [
+"$5,000",
+"$8,000",
+"$10,000",
+"$12,000",
+"$15,000"
+],
+"a": 2,
+"e": "0,06(20000 − x) + 0,09x = 1500 → 1200 + 0,03x = 1500 → x = <b>$10,000</b>."
+},
+{
+"id": "q311",
+"t": "q_word",
+"d": 3,
+"f": "mc",
+"q": "A truck leaves a depot at 8:00 a.m. traveling at 50 km/h. A car leaves the same depot at 9:30 a.m. on the same road traveling at 80 km/h. At what time does the car catch up with the truck?",
+"ch": [
+"11:00 a.m.",
+"11:30 a.m.",
+"12:00 noon",
+"12:30 p.m.",
+"1:00 p.m."
+],
+"a": 2,
+"e": "Lúc 9:30 xe tải đi trước 1,5 × 50 = 75 km. Tốc độ đuổi = 30 km/h → 2,5 giờ → <b>12:00</b>."
+},
+{
+"id": "q312",
+"t": "q_word",
+"d": 4,
+"f": "mc",
+"q": "Six workers can finish a project in 10 days. After 4 days, 2 workers leave. If all workers work at the same rate, how many days in total does the project take?",
+"ch": [
+"12",
+"13",
+"14",
+"15",
+"16"
+],
+"a": 1,
+"e": "Tổng công = 60 công-ngày. 4 ngày đầu làm 24 → còn 36, 4 người làm 9 ngày. Tổng = 4 + 9 = <b>13</b> ngày."
+},
+{
+"id": "q401",
+"t": "q_comb",
+"d": 3,
+"f": "mc",
+"q": "In how many ways can 5 people sit in a row of 5 chairs if two particular people, A and B, must sit next to each other?",
+"ch": [
+"24",
+"48",
+"60",
+"96",
+"120"
+],
+"a": 1,
+"e": "Gộp A, B thành một khối → 4 đơn vị xếp 4! = 24 cách, trong khối đổi chỗ 2 cách → <b>48</b>."
+},
+{
+"id": "q402",
+"t": "q_comb",
+"d": 4,
+"f": "mc",
+"q": "A committee of 3 is to be chosen from 5 men and 4 women. How many committees include at least one woman?",
+"ch": [
+"60",
+"64",
+"70",
+"74",
+"80"
+],
+"a": 3,
+"e": "Phần bù: tổng C(9,3) = 84 trừ toàn nam C(5,3) = 10 → <b>74</b>."
+},
+{
+"id": "q403",
+"t": "q_comb",
+"d": 2,
+"f": "mc",
+"q": "Two fair six-sided dice are rolled. What is the probability that the sum is 8?",
+"ch": [
+"1/9",
+"5/36",
+"1/6",
+"7/36",
+"2/9"
+],
+"a": 1,
+"e": "Các cặp (2,6),(3,5),(4,4),(5,3),(6,2) → 5 trên 36 → <b>5/36</b>."
+},
+{
+"id": "q404",
+"t": "q_comb",
+"d": 4,
+"f": "mc",
+"q": "A bag contains 4 red and 6 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are the same color?",
+"ch": [
+"1/3",
+"2/5",
+"7/15",
+"8/15",
+"3/5"
+],
+"a": 2,
+"e": "Cùng màu = C(4,2) + C(6,2) = 6 + 15 = 21 trên C(10,2) = 45 → 21/45 = <b>7/15</b>."
+},
+{
+"id": "q405",
+"t": "q_comb",
+"d": 3,
+"f": "mc",
+"q": "How many different arrangements of the letters in the word LEVEL are possible?",
+"ch": [
+"20",
+"24",
+"30",
+"60",
+"120"
+],
+"a": 2,
+"e": "5 chữ, L lặp 2, E lặp 2 → 5!/(2!·2!) = <b>30</b>."
+},
+{
+"id": "q406",
+"t": "q_comb",
+"d": 4,
+"f": "mc",
+"q": "A fair coin is tossed 5 times. What is the probability of getting at least 2 heads?",
+"ch": [
+"11/16",
+"3/4",
+"13/16",
+"7/8",
+"31/32"
+],
+"a": 2,
+"e": "Phần bù: 0 mặt ngửa (1 cách) + 1 mặt ngửa (5 cách) = 6/32. 1 − 6/32 = 26/32 = <b>13/16</b>."
+},
+{
+"id": "q407",
+"t": "q_comb",
+"d": 5,
+"f": "mc",
+"q": "How many four-digit even integers have four different digits?",
+"ch": [
+"2016",
+"2240",
+"2296",
+"2520",
+"4536"
+],
+"a": 2,
+"e": "Tách theo chữ số hàng đơn vị. Tận cùng 0: 9·8·7 = 504. Tận cùng 2/4/6/8 (4 cách): hàng nghìn 8 cách (khác 0 và khác chữ số cuối), rồi 8 và 7 → 4·8·8·7 = 1792. Tổng <b>2296</b>."
+},
+{
+"id": "q408",
+"t": "q_comb",
+"d": 3,
+"f": "mc",
+"q": "Events A and B are independent, with P(A) = 0.6 and P(B) = 0.5. What is the probability that exactly one of the two events occurs?",
+"ch": [
+"0.3",
+"0.4",
+"0.5",
+"0.6",
+"0.8"
+],
+"a": 2,
+"e": "P = P(A)(1−P(B)) + (1−P(A))P(B) = 0,3 + 0,2 = <b>0,5</b>."
+},
+{
+"id": "q409",
+"t": "q_comb",
+"d": 4,
+"f": "mc",
+"q": "In how many ways can 6 people be divided into 3 pairs?",
+"ch": [
+"15",
+"30",
+"45",
+"90",
+"720"
+],
+"a": 0,
+"e": "Chọn cặp lần lượt: C(6,2)·C(4,2)·C(2,2) = 90, nhưng thứ tự 3 cặp không quan trọng → chia 3! = 6 → <b>15</b>."
+},
+{
+"id": "q410",
+"t": "q_comb",
+"d": 3,
+"f": "mc",
+"q": "An integer is chosen at random from 1 to 100, inclusive. What is the probability that it is divisible by 4 or by 6?",
+"ch": [
+"0.25",
+"0.33",
+"0.34",
+"0.41",
+"0.50"
+],
+"a": 1,
+"e": "Chia hết cho 4: 25; cho 6: 16; cho cả hai (bội 12): 8. 25 + 16 − 8 = 33 → <b>0,33</b>."
+},
+{
+"id": "q411",
+"t": "q_comb",
+"d": 4,
+"f": "mc",
+"q": "In how many ways can 7 different books be given to two people, A and B, so that each person receives at least one book?",
+"ch": [
+"64",
+"126",
+"128",
+"254",
+"5040"
+],
+"a": 1,
+"e": "Mỗi cuốn 2 lựa chọn → 2⁷ = 128, trừ 2 trường hợp một người nhận hết → <b>126</b>."
+}
+]
+}
