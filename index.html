@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Học tiếng Anh mỗi ngày</title>
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">🇬🇧 <b>Học tiếng Anh</b> <span>mỗi ngày</span></div></header>
+<main id="main"></main>
+<nav>
+  <button data-tab="home"><i>🏠</i>Hôm nay</button>
+  <button data-tab="prog"><i>📈</i>Tiến độ</button>
+  <button data-tab="lib"><i>📚</i>Thư viện</button>
+  <button data-tab="set"><i>⚙️</i>Cài đặt</button>
+</nav>
+<section id="run">
+  <div class="runtop"><button id="runClose" aria-label="Đóng">✕</button><span id="runTitle"></span></div>
+  <div class="bar run"><i id="runBar"></i></div>
+  <div id="stage"></div>
+</section>
+<div id="modal" onclick="if(event.target===this)closeModal()"></div>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
