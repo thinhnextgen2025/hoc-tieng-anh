@@ -1,14 +1,22 @@
 <!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Pokiwar</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="robots" content="noindex">
 <style>html,body{margin:0;height:100%;background:#0b1020;color:#fff;overflow:hidden;font:16px system-ui;touch-action:none}canvas{display:block;outline:none}#s{position:fixed;inset:0;display:grid;place-content:center;text-align:center;gap:12px;background:#0b1020;padding:20px}progress{width:260px}</style></head>
-<body><canvas id="canvas" tabindex="0"></canvas><div id="s"><b>Pokiwar</b><small>Xoay ngang điện thoại để chơi. Lần đầu tải khoảng 200 MB, nên dùng Wi-Fi.</small><span id="m">Đang tải game…</span><progress id="p" max="1" value="0"></progress></div>
+<body><canvas id="canvas" tabindex="0"></canvas><div id="s"><b>Pokiwar</b><small>Xoay ngang điện thoại để chơi. Lần đầu tải khoảng 130 MB, nên dùng Wi-Fi.</small><span id="m">Đang tải game…</span><progress id="p" max="1" value="0"></progress></div>
 <script src="lazy.js"></script><script src="godot.js"></script><script>
 (async()=>{const m=document.getElementById('m');try{
-globalThis.__files=await(await fetch('files.json')).json();
-const list=await(await fetch('truoc.json')).json();let done=0;
-await Promise.all([...Array(12)].map(async()=>{for(let f;f=list.pop();){try{await(await fetch('/res/'+f.split('/').map(encodeURIComponent).join('/'))).arrayBuffer()}catch{}done++;m.textContent='Đang tải ảnh '+done+'…'}}));m.textContent='Đang mở game…';
-const e=new Engine({args:[],canvasResizePolicy:2,executable:'godot',mainPack:'game.pck',experimentalVK:true,focusCanvas:true,
+// Điện thoại dùng bản nhẹ; thêm ?net=1 để ép bản nét, ?nhe=1 để ép bản nhẹ.
+const run=Math.random().toString(36).slice(2,8);let step='bat-dau';
+const log=x=>{if(x)step=x;const l=globalThis.__lazyStats||{};navigator.sendBeacon('/nhat-ky',[run,step,N?'nhe':'net','heap',globalThis.__heap?__heap()/1e6|0:0,'anh',l.n|0,'loi',(l.fail||[]).length,Math.round(performance.now()/1000)+'s'].join(' '))};
+addEventListener('error',e=>log('error:'+String(e.message).slice(0,200)));addEventListener('unhandledrejection',e=>log('reject:'+String(e.reason&&e.reason.message||e.reason).slice(0,200)));
+document.getElementById('canvas').addEventListener('webglcontextlost',()=>log('mat-webgl'));
+const q=new URLSearchParams(location.search),N=globalThis.__nhe=q.has('nhe')||(!q.has('net')&&matchMedia('(pointer:coarse)').matches);
+log('bat-dau '+navigator.userAgent.slice(0,160)+' '+screen.width+'x'+screen.height);setInterval(()=>log(),4000);
+if(N)try{const d=Math.min(devicePixelRatio||1,1.5);Object.defineProperty(window,'devicePixelRatio',{get:()=>d,configurable:true})}catch(e){}
+globalThis.__files=await(await fetch(N?'files-nhe.json':'files.json')).json();
+const list=(await(await fetch('truoc.json')).json()).map(p=>{const i=p.lastIndexOf('/'),v=__files[p.slice(0,i)]?.[p.slice(i+1)];return v&&v[2]===0?v[1]:p});let done=0;
+await Promise.all([...Array(N?5:12)].map(async()=>{for(let f;f=list.pop();){try{await(await fetch('/res/'+f.split('/').map(encodeURIComponent).join('/'))).arrayBuffer()}catch{}done++;m.textContent='Đang tải ảnh '+done+'…'}}));m.textContent='Đang mở game…';log('mo-game');
+const e=new Engine({args:[],canvasResizePolicy:2,executable:'godot',mainPack:N?'game-nhe.pck':'game.pck',experimentalVK:true,focusCanvas:true,
 onProgress:(c,t)=>{if(t)document.getElementById('p').value=c/t}});
-await e.startGame();document.getElementById('s').remove();
+await e.startGame();log('dang-chay');document.getElementById('s').remove();
 }catch(x){m.textContent='Lỗi mở game: '+(x&&x.message||x);console.error(x)}})()
 </script></body></html>

@@ -1,6 +1,6 @@
 // Ảnh game không nạp trước: mỗi file chỉ tải khi game mở tới.
 globalThis.__lazyInstall = function (FS) {
-  const tree = globalThis.__files, MAX = 48 * 1048576;
+  const tree = globalThis.__files, MAX = (globalThis.__nhe ? 12 : 48) * 1048576;
   const cache = new Map(); let held = 0;
   globalThis.__lazyStats = { n: 0, bytes: 0, ms: 0, fail: [], paths: [] };
   function get(path, size) {
@@ -24,6 +24,7 @@ globalThis.__lazyInstall = function (FS) {
   // size | [size, nguồn, 56] = ảnh webp nằm sau 56 byte đầu của .ctex | [size, nguồn, -56, w, h] = tự dựng .ctex từ webp
   function make(path, e) {
     if (typeof e === 'number') return get(path, e);
+    if (e[2] === 0) return get(e[1], e[0]);
     if (e[2] > 0) return get(e[1], e[0] + 56).subarray(56);
     const src = get(e[1], e[0] - 56), b = new Uint8Array(e[0]), v = new DataView(b.buffer);
     b.set([71, 83, 84, 50]);

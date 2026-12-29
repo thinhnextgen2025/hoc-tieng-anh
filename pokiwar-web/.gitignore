@@ -4,9 +4,10 @@ gofile.cfg
 web/*.pck
 web/*.wasm
 web/godot*
-web/files.json
+web/files*.json
 *.log
 mat-khau.txt
 chay.lock
 cong-cu/
 goc/
+may-khach.log

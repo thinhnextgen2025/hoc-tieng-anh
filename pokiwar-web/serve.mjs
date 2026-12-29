@@ -2,7 +2,7 @@
 import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import zlib from 'node:zlib';import crypto from 'node:crypto';
 const W=path.resolve(process.env.WEB||'web'),R=path.resolve(process.env.PROJECT),PW=process.env.WEB_PASSWORD,PORT=+process.env.WEB_PORT||8090,API=+process.env.API_PORT||8080;
 if(!PW){console.error('Thieu WEB_PASSWORD');process.exit(1)}
-const tree=JSON.parse(fs.readFileSync(W+'/files.json'));const allowed=new Set();for(const d in tree)for(const f in tree[d]){const e=tree[d][f];allowed.add(typeof e==='number'?(d?d+'/':'')+f:e[1])};
+const allowed=new Set();for(const j of ['files.json','files-nhe.json']){const tree=JSON.parse(fs.readFileSync(W+'/'+j));for(const d in tree)for(const f in tree[d]){const e=tree[d][f];allowed.add(typeof e==='number'?(d?d+'/':'')+f:e[1])}};
 const T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.wasm':'application/wasm','.json':'application/json','.pck':'application/octet-stream','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg'};
 const key=crypto.createHmac('sha256',PW).update('pokiwar').digest('hex');const eq=(a,b)=>{a=crypto.createHash('sha256').update(a).digest();b=crypto.createHash('sha256').update(b).digest();return crypto.timingSafeEqual(a,b)};
 const gz=new Map();let fails=0;setInterval(()=>{fails=0},60000).unref();
@@ -12,8 +12,10 @@ if(p==='/login'&&q.method==='POST'){let b='';q.on('data',c=>{b+=c;if(b.length>20
 // Link bấm là vào: /vao?p=<mật khẩu> đặt cookie rồi chuyển về trang chính.
 if(p==='/vao'){if(fails<20&&eq(u.searchParams.get('p')||'',PW))return s.writeHead(303,{Location:'/','Referrer-Policy':'no-referrer','Cache-Control':'no-store','Set-Cookie':`pk=${key}; Path=/; HttpOnly; SameSite=Lax; Max-Age=7776000`+(q.headers['x-forwarded-proto']==='https'?'; Secure':'')}).end();fails++;return s.writeHead(401,{'Content-Type':T['.html']}).end(login('Link sai hoặc đã cũ.'))}
 const ck=/(?:^|; )pk=([0-9a-f]+)/.exec(q.headers.cookie||'');if(!ck||!eq(ck[1],key))return s.writeHead(401,{'Content-Type':T['.html']}).end(login(''));
+// Điện thoại báo đang tới bước nào, để biết trang văng ở đâu.
+if(p==='/nhat-ky'&&q.method==='POST'){let b='';q.on('data',c=>{b+=c;if(b.length>1000)q.destroy()});q.on('end',()=>{try{if(!fs.existsSync('may-khach.log')||fs.statSync('may-khach.log').size<2e6)fs.appendFileSync('may-khach.log',new Date().toISOString()+' '+b.replace(/[^\x20-\x7e]/g,' ')+'\n')}catch{}s.writeHead(204).end()});return}
 if(/^\/(v1|admin|health)(\/|$)/.test(p)){const h={...q.headers};delete h.cookie;delete h['accept-encoding'];const r=http.request({host:'127.0.0.1',port:API,path:q.url,method:q.method,headers:h},a=>{const c=a.headers['cache-control'];s.writeHead(a.statusCode,{...a.headers,'cache-control':(c?c+', ':'')+'no-transform'});a.pipe(s)});r.on('error',()=>s.writeHead(502).end());q.pipe(r);return}
-let f,long=false;if(p.startsWith('/res/')){const k=p.slice(5);if(!allowed.has(k))return s.writeHead(404).end();f=R+'/'+k;long=true}else{const k=p==='/'?'index.html':p.slice(1);if(!/^[\w.]+$/.test(k)||!fs.existsSync(W+'/'+k))return s.writeHead(404).end();f=W+'/'+k}
+let f,long=false;if(p.startsWith('/res/')){const k=p.slice(5);if(!allowed.has(k))return s.writeHead(404).end();f=k.startsWith('NHE/')?path.join(R,'..','nhe',k.slice(4)):R+'/'+k;long=true}else{const k=p==='/'?'index.html':p.slice(1);if(!/^[\w.-]+$/.test(k)||!fs.existsSync(W+'/'+k))return s.writeHead(404).end();f=W+'/'+k}
 const x=path.extname(f),st=fs.statSync(f),et=`"${st.size}-${+st.mtime}"`,h={'Content-Type':T[x]||'application/octet-stream',ETag:et,'Cache-Control':long?'private, max-age=31536000, immutable':'no-cache'};
 if(q.headers['if-none-match']===et)return s.writeHead(304,h).end();
 if(!long&&/gzip/.test(q.headers['accept-encoding']||'')){let b=gz.get(et+f);if(!b){b=zlib.gzipSync(fs.readFileSync(f));gz.set(et+f,b)}return s.writeHead(200,{...h,'Content-Encoding':'gzip','Content-Length':b.length}).end(b)}
